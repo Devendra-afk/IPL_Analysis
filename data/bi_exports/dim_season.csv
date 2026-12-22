@@ -1,0 +1,17 @@
+SeasonKey,SeasonLabel,HostCountry,NumTeams,MatchesTotal,MatchesWithBBB,MatchesMetadataOnly,Champion,RunnerUp,HasMetadata,Notes
+2008,IPL 2008,India,8,58,58,0,Rajasthan Royals,Chennai Super Kings,1,First edition; won by RR
+2009,IPL 2009,South Africa,8,57,56,1,Deccan Chargers,Royal Challengers Bangalore,1,Relocated due to Indian General Elections
+2010,IPL 2010,India,8,60,59,1,Chennai Super Kings,Mumbai Indians,1,First 60-match season
+2011,IPL 2011,India,10,73,72,1,Chennai Super Kings,Royal Challengers Bangalore,1,Expanded with PWI and KTK
+2012,IPL 2012,India,9,74,74,0,Kolkata Knight Riders,Chennai Super Kings,1,KTK exited
+2013,IPL 2013,India,9,76,74,2,Mumbai Indians,Chennai Super Kings,1,SRH debuted replacing DCH
+2014,IPL 2014,UAE / India,8,60,59,1,Kolkata Knight Riders,Punjab Kings,1,First leg in UAE due to elections
+2015,IPL 2015,India,8,59,56,3,Mumbai Indians,Chennai Super Kings,1,Standard 8-team format
+2016,IPL 2016,India,8,60,60,0,Sunrisers Hyderabad,Royal Challengers Bangalore,1,GL and RPS replaced suspended CSK/RR
+2017,IPL 2017,India,8,59,58,1,Mumbai Indians,Rising Pune Supergiant,1,Last season for GL and RPS
+2018,IPL 2018,India,8,60,60,0,Chennai Super Kings,Sunrisers Hyderabad,1,CSK and RR returned
+2019,IPL 2019,India,8,60,57,3,Mumbai Indians,Chennai Super Kings,1,Standard 8-team format
+2020,IPL 2020,UAE,8,60,56,4,Mumbai Indians,Delhi Capitals,1,Moved to Sep-Nov in UAE due to COVID-19
+2021,IPL 2021,India / UAE,8,60,59,1,Chennai Super Kings,Kolkata Knight Riders,1,Split season paused due to COVID-19
+2022,IPL 2022,India,10,74,74,0,Gujarat Titans,Rajasthan Royals,1,Expanded with GT and LSG
+2023,IPL 2023,India,10,73,73,0,Chennai Super Kings,Gujarat Titans,0,Impact Player rule introduced; metadata absent

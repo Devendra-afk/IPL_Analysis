@@ -1,0 +1,179 @@
+{
+  "raw": {
+    "ball_by_ball": {
+      "rows": 239693,
+      "columns": 34,
+      "unique_matches": 1005,
+      "date_min": "2008-04-18",
+      "date_max": "2023-05-29",
+      "exact_duplicate_rows": 0,
+      "raw_venues": 41,
+      "raw_teams": 18,
+      "null_counts": {
+        "Method": 227866,
+        "Player Out": 227866,
+        "Runs to Get": 123927,
+        "Player Out Runs": 227866,
+        "Player Out Balls Faced": 227866
+      },
+      "duplicate_over_ball_rebowled_keys": 470,
+      "negative_balls_remaining_rows": 1,
+      "negative_runs_to_get_rows": 375,
+      "batter_plus_extra_mismatch_rows": 0,
+      "casing_duplicates_in_player_names": 0
+    },
+    "ipl_matches": {
+      "rows": 950,
+      "columns": 20,
+      "unique_matches": 950,
+      "date_min": "2008-04-18",
+      "date_max": "2022-05-29",
+      "raw_venues": 49,
+      "raw_teams": 18,
+      "won_by_counts": {
+        "Wickets": 509,
+        "Runs": 423,
+        "SuperOver": 14,
+        "NoResults": 4
+      },
+      "dls_method_count": 19,
+      "super_over_count": 14,
+      "no_result_count": 4
+    }
+  },
+  "tutorial_bugs_quantified": {
+    "chasing_win_pct_delivery_grain_WRONG": 53.38,
+    "chasing_win_pct_match_grain_CORRECT": 54.53,
+    "chasing_win_pct_bias_pp": -1.15,
+    "raw_batter_balls_faced_mismatch_rows": 55692,
+    "player_names_mangled_by_str_title_count": 390,
+    "player_names_mangled_examples": [
+      {
+        "raw": "AA Bilakhia",
+        "title_mangled": "Aa Bilakhia"
+      },
+      {
+        "raw": "AA Chavan",
+        "title_mangled": "Aa Chavan"
+      },
+      {
+        "raw": "AA Jhunjhunwala",
+        "title_mangled": "Aa Jhunjhunwala"
+      },
+      {
+        "raw": "AA Noffke",
+        "title_mangled": "Aa Noffke"
+      },
+      {
+        "raw": "AB Agarkar",
+        "title_mangled": "Ab Agarkar"
+      },
+      {
+        "raw": "AB Barath",
+        "title_mangled": "Ab Barath"
+      },
+      {
+        "raw": "AB Dinda",
+        "title_mangled": "Ab Dinda"
+      },
+      {
+        "raw": "AB McDonald",
+        "title_mangled": "Ab Mcdonald"
+      },
+      {
+        "raw": "AB de Villiers",
+        "title_mangled": "Ab De Villiers"
+      },
+      {
+        "raw": "AC Blizzard",
+        "title_mangled": "Ac Blizzard"
+      }
+    ],
+    "venues_missed_by_tutorial_map": [
+      "Dr. Y.S. Rajasekhara Reddy ACA-VDCA Cricket Stadium",
+      "Subrata Roy Sahara Stadium"
+    ],
+    "non_bowler_wickets_count": 1046,
+    "bowler_wickets_count": 10781,
+    "target_score_dls_mismatch_matches": 21
+  },
+  "cleaned": {
+    "fact_deliveries_rows": 239693,
+    "dim_match_rows": 1023,
+    "dim_match_with_bbb": 1005,
+    "dim_match_metadata_only": 18,
+    "dim_match_with_metadata": 950,
+    "dim_match_2023_no_metadata": 73,
+    "dim_season_rows": 16,
+    "dim_team_rows": 15,
+    "dim_venue_rows": 35,
+    "dim_player_rows": 693,
+    "total_runs_scored": 316292,
+    "total_batter_runs": 300185,
+    "total_extra_runs": 16107,
+    "total_fours": 27208,
+    "total_sixes": 11594,
+    "total_wickets": 11827,
+    "total_bowler_wickets": 10781,
+    "total_legal_balls": 231161,
+    "total_dot_balls_all": 83657,
+    "total_dot_balls_legal": 83657,
+    "dls_effective_matches": 21,
+    "dls_target_mismatch_ids": [
+      336022,
+      336025,
+      392183,
+      392186,
+      392214,
+      501215,
+      501245,
+      501255,
+      733993,
+      829743,
+      829807,
+      980943,
+      980989,
+      980997,
+      980999,
+      1082648,
+      1136566,
+      1136578,
+      1136592,
+      1359476,
+      1370353
+    ],
+    "reconciliation_checks": {
+      "runs_sum_matches_raw": true,
+      "batter_plus_extra_equals_total": true,
+      "bowler_plus_non_bowler_equals_total_wickets": true,
+      "no_orphan_match_keys": true,
+      "no_orphan_venue_keys": true,
+      "no_orphan_team_keys": true,
+      "no_orphan_player_keys": true
+    }
+  },
+  "source_coverage_gaps": {
+    "missing_2023_metadata_matches": 73,
+    "missing_2023_match_id_note": "Match 1359519 (LSG vs CSK, 2023-05-03, abandoned due to rain) absent from both raw files.",
+    "metadata_only_match_ids": [
+      392190,
+      419121,
+      501265,
+      598004,
+      598017,
+      729315,
+      829741,
+      829763,
+      829813,
+      1082625,
+      1175365,
+      1178424,
+      1178426,
+      1216493,
+      1216512,
+      1216517,
+      1216547,
+      1254077
+    ]
+  }
+}
