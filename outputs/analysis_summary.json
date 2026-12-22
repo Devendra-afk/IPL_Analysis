@@ -1,0 +1,1720 @@
+{
+  "headline_kpis": {
+    "seasons_covered": "2008\u20132023 (16 seasons)",
+    "total_matches_master": 1023,
+    "matches_with_ball_by_ball": 1005,
+    "matches_metadata_only": 18,
+    "matches_with_metadata_2008_2022": 950,
+    "total_deliveries": 239693,
+    "total_runs": 316292,
+    "total_fours": 27208,
+    "total_sixes": 11594,
+    "total_wickets_all": 11827,
+    "total_bowler_wickets": 10781,
+    "total_non_bowler_wickets": 1046,
+    "total_legal_dots": 83657,
+    "canonical_teams": 15,
+    "canonical_venues": 35,
+    "unique_players": 693,
+    "dls_effective_matches": 21,
+    "super_over_matches": 14,
+    "no_result_matches": 4
+  },
+  "statistical_tests": {
+    "chasing_win_pct_match_grain": {
+      "wins": 548,
+      "total": 1005,
+      "pct": 54.53,
+      "wilson_95_ci": [
+        51.44,
+        57.58
+      ],
+      "z_vs_50pct": 2.871,
+      "p_value": 0.0041,
+      "significant_at_0_05": true
+    },
+    "toss_winner_match_win_pct_2008_2022": {
+      "wins": 489,
+      "total": 946,
+      "pct": 51.69,
+      "wilson_95_ci": [
+        48.51,
+        54.86
+      ],
+      "z_vs_50pct": 1.04,
+      "p_value": 0.29815,
+      "significant_at_0_05": false
+    },
+    "field_first_decision_rate_2008_2022": {
+      "early_era_2008_2013_pct": 48.1,
+      "late_era_2018_2022_pct": 75.1
+    }
+  },
+  "orange_cap": [
+    {
+      "SeasonKey": 2008,
+      "Batter": "SE Marsh",
+      "BattingCode": "PBKS",
+      "Runs": 616,
+      "BallsFaced": 441,
+      "StrikeRate": 139.68,
+      "Average": 68.44,
+      "Fours": 59,
+      "Sixes": 26
+    },
+    {
+      "SeasonKey": 2009,
+      "Batter": "ML Hayden",
+      "BattingCode": "CSK",
+      "Runs": 572,
+      "BallsFaced": 395,
+      "StrikeRate": 144.81,
+      "Average": 52.0,
+      "Fours": 60,
+      "Sixes": 22
+    },
+    {
+      "SeasonKey": 2010,
+      "Batter": "SR Tendulkar",
+      "BattingCode": "MI",
+      "Runs": 618,
+      "BallsFaced": 466,
+      "StrikeRate": 132.62,
+      "Average": 47.54,
+      "Fours": 86,
+      "Sixes": 3
+    },
+    {
+      "SeasonKey": 2011,
+      "Batter": "CH Gayle",
+      "BattingCode": "RCB",
+      "Runs": 608,
+      "BallsFaced": 332,
+      "StrikeRate": 183.13,
+      "Average": 67.56,
+      "Fours": 57,
+      "Sixes": 44
+    },
+    {
+      "SeasonKey": 2012,
+      "Batter": "CH Gayle",
+      "BattingCode": "RCB",
+      "Runs": 733,
+      "BallsFaced": 456,
+      "StrikeRate": 160.75,
+      "Average": 61.08,
+      "Fours": 46,
+      "Sixes": 59
+    },
+    {
+      "SeasonKey": 2013,
+      "Batter": "MEK Hussey",
+      "BattingCode": "CSK",
+      "Runs": 733,
+      "BallsFaced": 566,
+      "StrikeRate": 129.51,
+      "Average": 52.36,
+      "Fours": 81,
+      "Sixes": 17
+    },
+    {
+      "SeasonKey": 2014,
+      "Batter": "RV Uthappa",
+      "BattingCode": "KKR",
+      "Runs": 660,
+      "BallsFaced": 478,
+      "StrikeRate": 138.08,
+      "Average": 47.14,
+      "Fours": 74,
+      "Sixes": 18
+    },
+    {
+      "SeasonKey": 2015,
+      "Batter": "DA Warner",
+      "BattingCode": "SRH",
+      "Runs": 562,
+      "BallsFaced": 359,
+      "StrikeRate": 156.55,
+      "Average": 43.23,
+      "Fours": 65,
+      "Sixes": 21
+    },
+    {
+      "SeasonKey": 2016,
+      "Batter": "V Kohli",
+      "BattingCode": "RCB",
+      "Runs": 973,
+      "BallsFaced": 640,
+      "StrikeRate": 152.03,
+      "Average": 81.08,
+      "Fours": 84,
+      "Sixes": 38
+    },
+    {
+      "SeasonKey": 2017,
+      "Batter": "DA Warner",
+      "BattingCode": "SRH",
+      "Runs": 641,
+      "BallsFaced": 452,
+      "StrikeRate": 141.81,
+      "Average": 58.27,
+      "Fours": 63,
+      "Sixes": 26
+    },
+    {
+      "SeasonKey": 2018,
+      "Batter": "KS Williamson",
+      "BattingCode": "SRH",
+      "Runs": 735,
+      "BallsFaced": 516,
+      "StrikeRate": 142.44,
+      "Average": 52.5,
+      "Fours": 64,
+      "Sixes": 28
+    },
+    {
+      "SeasonKey": 2019,
+      "Batter": "DA Warner",
+      "BattingCode": "SRH",
+      "Runs": 692,
+      "BallsFaced": 481,
+      "StrikeRate": 143.87,
+      "Average": 69.2,
+      "Fours": 57,
+      "Sixes": 21
+    },
+    {
+      "SeasonKey": 2020,
+      "Batter": "S Dhawan",
+      "BattingCode": "DC",
+      "Runs": 618,
+      "BallsFaced": 425,
+      "StrikeRate": 145.41,
+      "Average": 47.54,
+      "Fours": 67,
+      "Sixes": 13
+    },
+    {
+      "SeasonKey": 2021,
+      "Batter": "RD Gaikwad",
+      "BattingCode": "CSK",
+      "Runs": 635,
+      "BallsFaced": 466,
+      "StrikeRate": 136.27,
+      "Average": 45.36,
+      "Fours": 64,
+      "Sixes": 23
+    },
+    {
+      "SeasonKey": 2022,
+      "Batter": "JC Buttler",
+      "BattingCode": "RR",
+      "Runs": 863,
+      "BallsFaced": 579,
+      "StrikeRate": 149.05,
+      "Average": 57.53,
+      "Fours": 84,
+      "Sixes": 45
+    },
+    {
+      "SeasonKey": 2023,
+      "Batter": "Shubman Gill",
+      "BattingCode": "GT",
+      "Runs": 890,
+      "BallsFaced": 564,
+      "StrikeRate": 157.8,
+      "Average": 59.33,
+      "Fours": 85,
+      "Sixes": 33
+    }
+  ],
+  "most_sixes": [
+    {
+      "SeasonKey": 2008,
+      "Batter": "ST Jayasuriya",
+      "BattingCode": "MI",
+      "Sixes": 31,
+      "Runs": 514
+    },
+    {
+      "SeasonKey": 2009,
+      "Batter": "AC Gilchrist",
+      "BattingCode": "DCH",
+      "Sixes": 29,
+      "Runs": 495
+    },
+    {
+      "SeasonKey": 2010,
+      "Batter": "RV Uthappa",
+      "BattingCode": "RCB",
+      "Sixes": 27,
+      "Runs": 374
+    },
+    {
+      "SeasonKey": 2011,
+      "Batter": "CH Gayle",
+      "BattingCode": "RCB",
+      "Sixes": 44,
+      "Runs": 608
+    },
+    {
+      "SeasonKey": 2012,
+      "Batter": "CH Gayle",
+      "BattingCode": "RCB",
+      "Sixes": 59,
+      "Runs": 733
+    },
+    {
+      "SeasonKey": 2013,
+      "Batter": "CH Gayle",
+      "BattingCode": "RCB",
+      "Sixes": 49,
+      "Runs": 694
+    },
+    {
+      "SeasonKey": 2014,
+      "Batter": "GJ Maxwell",
+      "BattingCode": "PBKS",
+      "Sixes": 36,
+      "Runs": 552
+    },
+    {
+      "SeasonKey": 2015,
+      "Batter": "CH Gayle",
+      "BattingCode": "RCB",
+      "Sixes": 37,
+      "Runs": 480
+    },
+    {
+      "SeasonKey": 2016,
+      "Batter": "V Kohli",
+      "BattingCode": "RCB",
+      "Sixes": 38,
+      "Runs": 973
+    },
+    {
+      "SeasonKey": 2017,
+      "Batter": "DA Warner",
+      "BattingCode": "SRH",
+      "Sixes": 26,
+      "Runs": 641
+    },
+    {
+      "SeasonKey": 2018,
+      "Batter": "RR Pant",
+      "BattingCode": "DC",
+      "Sixes": 37,
+      "Runs": 684
+    },
+    {
+      "SeasonKey": 2019,
+      "Batter": "AD Russell",
+      "BattingCode": "KKR",
+      "Sixes": 46,
+      "Runs": 448
+    },
+    {
+      "SeasonKey": 2020,
+      "Batter": "SV Samson",
+      "BattingCode": "RR",
+      "Sixes": 26,
+      "Runs": 375
+    },
+    {
+      "SeasonKey": 2021,
+      "Batter": "KL Rahul",
+      "BattingCode": "PBKS",
+      "Sixes": 30,
+      "Runs": 626
+    },
+    {
+      "SeasonKey": 2022,
+      "Batter": "JC Buttler",
+      "BattingCode": "RR",
+      "Sixes": 45,
+      "Runs": 863
+    },
+    {
+      "SeasonKey": 2023,
+      "Batter": "F du Plessis",
+      "BattingCode": "RCB",
+      "Sixes": 36,
+      "Runs": 730
+    }
+  ],
+  "purple_cap": [
+    {
+      "SeasonKey": 2008,
+      "Bowler": "Sohail Tanvir",
+      "BowlingCode": "RR",
+      "Wickets": 22,
+      "Economy": 6.46,
+      "RunsConceded": 266,
+      "LegalBalls": 247
+    },
+    {
+      "SeasonKey": 2009,
+      "Bowler": "RP Singh",
+      "BowlingCode": "DCH",
+      "Wickets": 23,
+      "Economy": 6.99,
+      "RunsConceded": 417,
+      "LegalBalls": 358
+    },
+    {
+      "SeasonKey": 2010,
+      "Bowler": "PP Ojha",
+      "BowlingCode": "DCH",
+      "Wickets": 21,
+      "Economy": 7.29,
+      "RunsConceded": 429,
+      "LegalBalls": 353
+    },
+    {
+      "SeasonKey": 2011,
+      "Bowler": "SL Malinga",
+      "BowlingCode": "MI",
+      "Wickets": 28,
+      "Economy": 5.95,
+      "RunsConceded": 375,
+      "LegalBalls": 378
+    },
+    {
+      "SeasonKey": 2012,
+      "Bowler": "M Morkel",
+      "BowlingCode": "DC",
+      "Wickets": 25,
+      "Economy": 7.19,
+      "RunsConceded": 453,
+      "LegalBalls": 378
+    },
+    {
+      "SeasonKey": 2013,
+      "Bowler": "DJ Bravo",
+      "BowlingCode": "CSK",
+      "Wickets": 32,
+      "Economy": 7.95,
+      "RunsConceded": 497,
+      "LegalBalls": 375
+    },
+    {
+      "SeasonKey": 2014,
+      "Bowler": "MM Sharma",
+      "BowlingCode": "CSK",
+      "Wickets": 23,
+      "Economy": 8.4,
+      "RunsConceded": 452,
+      "LegalBalls": 323
+    },
+    {
+      "SeasonKey": 2015,
+      "Bowler": "DJ Bravo",
+      "BowlingCode": "CSK",
+      "Wickets": 26,
+      "Economy": 8.14,
+      "RunsConceded": 426,
+      "LegalBalls": 314
+    },
+    {
+      "SeasonKey": 2016,
+      "Bowler": "B Kumar",
+      "BowlingCode": "SRH",
+      "Wickets": 23,
+      "Economy": 7.42,
+      "RunsConceded": 490,
+      "LegalBalls": 396
+    },
+    {
+      "SeasonKey": 2017,
+      "Bowler": "B Kumar",
+      "BowlingCode": "SRH",
+      "Wickets": 26,
+      "Economy": 7.05,
+      "RunsConceded": 369,
+      "LegalBalls": 314
+    },
+    {
+      "SeasonKey": 2018,
+      "Bowler": "AJ Tye",
+      "BowlingCode": "PBKS",
+      "Wickets": 24,
+      "Economy": 8.0,
+      "RunsConceded": 448,
+      "LegalBalls": 336
+    },
+    {
+      "SeasonKey": 2019,
+      "Bowler": "Imran Tahir",
+      "BowlingCode": "CSK",
+      "Wickets": 26,
+      "Economy": 6.7,
+      "RunsConceded": 431,
+      "LegalBalls": 386
+    },
+    {
+      "SeasonKey": 2020,
+      "Bowler": "K Rabada",
+      "BowlingCode": "DC",
+      "Wickets": 28,
+      "Economy": 8.45,
+      "RunsConceded": 521,
+      "LegalBalls": 370
+    },
+    {
+      "SeasonKey": 2021,
+      "Bowler": "HV Patel",
+      "BowlingCode": "RCB",
+      "Wickets": 32,
+      "Economy": 8.15,
+      "RunsConceded": 459,
+      "LegalBalls": 338
+    },
+    {
+      "SeasonKey": 2022,
+      "Bowler": "YS Chahal",
+      "BowlingCode": "RR",
+      "Wickets": 27,
+      "Economy": 7.75,
+      "RunsConceded": 527,
+      "LegalBalls": 408
+    },
+    {
+      "SeasonKey": 2023,
+      "Bowler": "Mohammed Shami",
+      "BowlingCode": "GT",
+      "Wickets": 28,
+      "Economy": 8.05,
+      "RunsConceded": 523,
+      "LegalBalls": 390
+    }
+  ],
+  "most_dot_balls": [
+    {
+      "SeasonKey": 2008,
+      "Bowler": "SR Watson",
+      "BowlingCode": "RR",
+      "DotBallsLegal": 158,
+      "DotBallPct": 48.6,
+      "Economy": 7.07
+    },
+    {
+      "SeasonKey": 2009,
+      "Bowler": "RP Singh",
+      "BowlingCode": "DCH",
+      "DotBallsLegal": 169,
+      "DotBallPct": 47.2,
+      "Economy": 6.99
+    },
+    {
+      "SeasonKey": 2010,
+      "Bowler": "DW Steyn",
+      "BowlingCode": "RCB",
+      "DotBallsLegal": 164,
+      "DotBallPct": 46.3,
+      "Economy": 6.88
+    },
+    {
+      "SeasonKey": 2011,
+      "Bowler": "SL Malinga",
+      "BowlingCode": "MI",
+      "DotBallsLegal": 183,
+      "DotBallPct": 48.4,
+      "Economy": 5.95
+    },
+    {
+      "SeasonKey": 2012,
+      "Bowler": "P Kumar",
+      "BowlingCode": "PBKS",
+      "DotBallsLegal": 168,
+      "DotBallPct": 44.4,
+      "Economy": 6.89
+    },
+    {
+      "SeasonKey": 2013,
+      "Bowler": "DW Steyn",
+      "BowlingCode": "SRH",
+      "DotBallsLegal": 202,
+      "DotBallPct": 52.7,
+      "Economy": 5.44
+    },
+    {
+      "SeasonKey": 2014,
+      "Bowler": "AR Patel",
+      "BowlingCode": "PBKS",
+      "DotBallsLegal": 157,
+      "DotBallPct": 39.6,
+      "Economy": 6.14
+    },
+    {
+      "SeasonKey": 2015,
+      "Bowler": "A Nehra",
+      "BowlingCode": "CSK",
+      "DotBallsLegal": 170,
+      "DotBallPct": 45.7,
+      "Economy": 7.24
+    },
+    {
+      "SeasonKey": 2016,
+      "Bowler": "B Kumar",
+      "BowlingCode": "SRH",
+      "DotBallsLegal": 156,
+      "DotBallPct": 39.4,
+      "Economy": 7.42
+    },
+    {
+      "SeasonKey": 2017,
+      "Bowler": "SP Narine",
+      "BowlingCode": "KKR",
+      "DotBallsLegal": 133,
+      "DotBallPct": 37.6,
+      "Economy": 6.98
+    },
+    {
+      "SeasonKey": 2018,
+      "Bowler": "Rashid Khan",
+      "BowlingCode": "SRH",
+      "DotBallsLegal": 162,
+      "DotBallPct": 39.7,
+      "Economy": 6.74
+    },
+    {
+      "SeasonKey": 2019,
+      "Bowler": "DL Chahar",
+      "BowlingCode": "CSK",
+      "DotBallsLegal": 186,
+      "DotBallPct": 48.1,
+      "Economy": 7.47
+    },
+    {
+      "SeasonKey": 2020,
+      "Bowler": "JC Archer",
+      "BowlingCode": "RR",
+      "DotBallsLegal": 171,
+      "DotBallPct": 51.2,
+      "Economy": 6.63
+    },
+    {
+      "SeasonKey": 2021,
+      "Bowler": "CV Varun",
+      "BowlingCode": "KKR",
+      "DotBallsLegal": 142,
+      "DotBallPct": 34.8,
+      "Economy": 6.59
+    },
+    {
+      "SeasonKey": 2022,
+      "Bowler": "M Prasidh Krishna",
+      "BowlingCode": "RR",
+      "DotBallsLegal": 193,
+      "DotBallPct": 48.4,
+      "Economy": 8.29
+    },
+    {
+      "SeasonKey": 2023,
+      "Bowler": "Mohammed Shami",
+      "BowlingCode": "GT",
+      "DotBallsLegal": 184,
+      "DotBallPct": 47.2,
+      "Economy": 8.05
+    }
+  ],
+  "targets_by_season": [
+    {
+      "Season": 2008,
+      "HighestTarget": 241.0,
+      "LowestTarget_All": 53.0,
+      "LowestTarget_NonDLS": 68.0,
+      "HasDLS_Lowest": true
+    },
+    {
+      "Season": 2009,
+      "HighestTarget": 212.0,
+      "LowestTarget_All": 54.0,
+      "LowestTarget_NonDLS": 102.0,
+      "HasDLS_Lowest": true
+    },
+    {
+      "Season": 2010,
+      "HighestTarget": 247.0,
+      "LowestTarget_All": 83.0,
+      "LowestTarget_NonDLS": 83.0,
+      "HasDLS_Lowest": false
+    },
+    {
+      "Season": 2011,
+      "HighestTarget": 233.0,
+      "LowestTarget_All": 52.0,
+      "LowestTarget_NonDLS": 82.0,
+      "HasDLS_Lowest": true
+    },
+    {
+      "Season": 2012,
+      "HighestTarget": 223.0,
+      "LowestTarget_All": 93.0,
+      "LowestTarget_NonDLS": 93.0,
+      "HasDLS_Lowest": false
+    },
+    {
+      "Season": 2013,
+      "HighestTarget": 264.0,
+      "LowestTarget_All": 81.0,
+      "LowestTarget_NonDLS": 81.0,
+      "HasDLS_Lowest": false
+    },
+    {
+      "Season": 2014,
+      "HighestTarget": 232.0,
+      "LowestTarget_All": 43.0,
+      "LowestTarget_NonDLS": 71.0,
+      "HasDLS_Lowest": true
+    },
+    {
+      "Season": 2015,
+      "HighestTarget": 236.0,
+      "LowestTarget_All": 81.0,
+      "LowestTarget_NonDLS": 96.0,
+      "HasDLS_Lowest": true
+    },
+    {
+      "Season": 2016,
+      "HighestTarget": 249.0,
+      "LowestTarget_All": 58.0,
+      "LowestTarget_NonDLS": 99.0,
+      "HasDLS_Lowest": true
+    },
+    {
+      "Season": 2017,
+      "HighestTarget": 231.0,
+      "LowestTarget_All": 48.0,
+      "LowestTarget_NonDLS": 68.0,
+      "HasDLS_Lowest": true
+    },
+    {
+      "Season": 2018,
+      "HighestTarget": 246.0,
+      "LowestTarget_All": 71.0,
+      "LowestTarget_NonDLS": 89.0,
+      "HasDLS_Lowest": true
+    },
+    {
+      "Season": 2019,
+      "HighestTarget": 233.0,
+      "LowestTarget_All": 71.0,
+      "LowestTarget_NonDLS": 71.0,
+      "HasDLS_Lowest": false
+    },
+    {
+      "Season": 2020,
+      "HighestTarget": 229.0,
+      "LowestTarget_All": 85.0,
+      "LowestTarget_NonDLS": 85.0,
+      "HasDLS_Lowest": false
+    },
+    {
+      "Season": 2021,
+      "HighestTarget": 236.0,
+      "LowestTarget_All": 91.0,
+      "LowestTarget_NonDLS": 91.0,
+      "HasDLS_Lowest": false
+    },
+    {
+      "Season": 2022,
+      "HighestTarget": 223.0,
+      "LowestTarget_All": 69.0,
+      "LowestTarget_NonDLS": 69.0,
+      "HasDLS_Lowest": false
+    },
+    {
+      "Season": 2023,
+      "HighestTarget": 258.0,
+      "LowestTarget_All": 119.0,
+      "LowestTarget_NonDLS": 119.0,
+      "HasDLS_Lowest": false
+    }
+  ],
+  "titles_and_finals": [
+    {
+      "Team": "Chennai Super Kings",
+      "Titles": 5,
+      "RunnersUp": 5,
+      "Finals": 10,
+      "WinPctInFinals": 50.0
+    },
+    {
+      "Team": "Mumbai Indians",
+      "Titles": 5,
+      "RunnersUp": 1,
+      "Finals": 6,
+      "WinPctInFinals": 83.3
+    },
+    {
+      "Team": "Kolkata Knight Riders",
+      "Titles": 2,
+      "RunnersUp": 1,
+      "Finals": 3,
+      "WinPctInFinals": 66.7
+    },
+    {
+      "Team": "Rajasthan Royals",
+      "Titles": 1,
+      "RunnersUp": 1,
+      "Finals": 2,
+      "WinPctInFinals": 50.0
+    },
+    {
+      "Team": "Sunrisers Hyderabad",
+      "Titles": 1,
+      "RunnersUp": 1,
+      "Finals": 2,
+      "WinPctInFinals": 50.0
+    },
+    {
+      "Team": "Gujarat Titans",
+      "Titles": 1,
+      "RunnersUp": 1,
+      "Finals": 2,
+      "WinPctInFinals": 50.0
+    },
+    {
+      "Team": "Deccan Chargers",
+      "Titles": 1,
+      "RunnersUp": 0,
+      "Finals": 1,
+      "WinPctInFinals": 100.0
+    },
+    {
+      "Team": "Royal Challengers Bangalore",
+      "Titles": 0,
+      "RunnersUp": 3,
+      "Finals": 3,
+      "WinPctInFinals": 0.0
+    },
+    {
+      "Team": "Punjab Kings",
+      "Titles": 0,
+      "RunnersUp": 1,
+      "Finals": 1,
+      "WinPctInFinals": 0.0
+    },
+    {
+      "Team": "Rising Pune Supergiant",
+      "Titles": 0,
+      "RunnersUp": 1,
+      "Finals": 1,
+      "WinPctInFinals": 0.0
+    },
+    {
+      "Team": "Delhi Capitals",
+      "Titles": 0,
+      "RunnersUp": 1,
+      "Finals": 1,
+      "WinPctInFinals": 0.0
+    }
+  ],
+  "chasing_by_season": [
+    {
+      "Season": 2008,
+      "ChasingWins": 36,
+      "TotalMatches": 58,
+      "DefendingWins": 22,
+      "ChasingPct": 62.1,
+      "DefendingPct": 37.9
+    },
+    {
+      "Season": 2009,
+      "ChasingWins": 30,
+      "TotalMatches": 56,
+      "DefendingWins": 26,
+      "ChasingPct": 53.6,
+      "DefendingPct": 46.4
+    },
+    {
+      "Season": 2010,
+      "ChasingWins": 28,
+      "TotalMatches": 59,
+      "DefendingWins": 31,
+      "ChasingPct": 47.5,
+      "DefendingPct": 52.5
+    },
+    {
+      "Season": 2011,
+      "ChasingWins": 40,
+      "TotalMatches": 72,
+      "DefendingWins": 32,
+      "ChasingPct": 55.6,
+      "DefendingPct": 44.4
+    },
+    {
+      "Season": 2012,
+      "ChasingWins": 40,
+      "TotalMatches": 74,
+      "DefendingWins": 34,
+      "ChasingPct": 54.1,
+      "DefendingPct": 45.9
+    },
+    {
+      "Season": 2013,
+      "ChasingWins": 37,
+      "TotalMatches": 74,
+      "DefendingWins": 37,
+      "ChasingPct": 50.0,
+      "DefendingPct": 50.0
+    },
+    {
+      "Season": 2014,
+      "ChasingWins": 37,
+      "TotalMatches": 59,
+      "DefendingWins": 22,
+      "ChasingPct": 62.7,
+      "DefendingPct": 37.3
+    },
+    {
+      "Season": 2015,
+      "ChasingWins": 24,
+      "TotalMatches": 56,
+      "DefendingWins": 32,
+      "ChasingPct": 42.9,
+      "DefendingPct": 57.1
+    },
+    {
+      "Season": 2016,
+      "ChasingWins": 41,
+      "TotalMatches": 60,
+      "DefendingWins": 19,
+      "ChasingPct": 68.3,
+      "DefendingPct": 31.7
+    },
+    {
+      "Season": 2017,
+      "ChasingWins": 32,
+      "TotalMatches": 58,
+      "DefendingWins": 26,
+      "ChasingPct": 55.2,
+      "DefendingPct": 44.8
+    },
+    {
+      "Season": 2018,
+      "ChasingWins": 32,
+      "TotalMatches": 60,
+      "DefendingWins": 28,
+      "ChasingPct": 53.3,
+      "DefendingPct": 46.7
+    },
+    {
+      "Season": 2019,
+      "ChasingWins": 35,
+      "TotalMatches": 57,
+      "DefendingWins": 22,
+      "ChasingPct": 61.4,
+      "DefendingPct": 38.6
+    },
+    {
+      "Season": 2020,
+      "ChasingWins": 29,
+      "TotalMatches": 56,
+      "DefendingWins": 27,
+      "ChasingPct": 51.8,
+      "DefendingPct": 48.2
+    },
+    {
+      "Season": 2021,
+      "ChasingWins": 37,
+      "TotalMatches": 59,
+      "DefendingWins": 22,
+      "ChasingPct": 62.7,
+      "DefendingPct": 37.3
+    },
+    {
+      "Season": 2022,
+      "ChasingWins": 37,
+      "TotalMatches": 74,
+      "DefendingWins": 37,
+      "ChasingPct": 50.0,
+      "DefendingPct": 50.0
+    },
+    {
+      "Season": 2023,
+      "ChasingWins": 33,
+      "TotalMatches": 73,
+      "DefendingWins": 40,
+      "ChasingPct": 45.2,
+      "DefendingPct": 54.8
+    }
+  ],
+  "chasing_by_team": [
+    {
+      "Team": "Gujarat Titans",
+      "ChasedWins": 14,
+      "MatchesChased": 18,
+      "ChasingWinPct": 77.78,
+      "CI_Low": 54.79,
+      "CI_High": 91.0,
+      "Status": "Active"
+    },
+    {
+      "Team": "Gujarat Lions",
+      "ChasedWins": 12,
+      "MatchesChased": 16,
+      "ChasingWinPct": 75.0,
+      "CI_Low": 50.5,
+      "CI_High": 89.82,
+      "Status": "Defunct"
+    },
+    {
+      "Team": "Rising Pune Supergiant",
+      "ChasedWins": 10,
+      "MatchesChased": 15,
+      "ChasingWinPct": 66.67,
+      "CI_Low": 41.71,
+      "CI_High": 84.82,
+      "Status": "Defunct"
+    },
+    {
+      "Team": "Chennai Super Kings",
+      "ChasedWins": 65,
+      "MatchesChased": 100,
+      "ChasingWinPct": 65.0,
+      "CI_Low": 55.25,
+      "CI_High": 73.64,
+      "Status": "Active"
+    },
+    {
+      "Team": "Mumbai Indians",
+      "ChasedWins": 69,
+      "MatchesChased": 116,
+      "ChasingWinPct": 59.48,
+      "CI_Low": 50.38,
+      "CI_High": 67.97,
+      "Status": "Active"
+    },
+    {
+      "Team": "Kolkata Knight Riders",
+      "ChasedWins": 73,
+      "MatchesChased": 124,
+      "ChasingWinPct": 58.87,
+      "CI_Low": 50.07,
+      "CI_High": 67.14,
+      "Status": "Active"
+    },
+    {
+      "Team": "Kochi Tuskers Kerala",
+      "ChasedWins": 4,
+      "MatchesChased": 7,
+      "ChasingWinPct": 57.14,
+      "CI_Low": 25.05,
+      "CI_High": 84.18,
+      "Status": "Defunct"
+    },
+    {
+      "Team": "Rajasthan Royals",
+      "ChasedWins": 60,
+      "MatchesChased": 106,
+      "ChasingWinPct": 56.6,
+      "CI_Low": 47.1,
+      "CI_High": 65.64,
+      "Status": "Active"
+    },
+    {
+      "Team": "Royal Challengers Bangalore",
+      "ChasedWins": 61,
+      "MatchesChased": 117,
+      "ChasingWinPct": 52.14,
+      "CI_Low": 43.16,
+      "CI_High": 60.98,
+      "Status": "Active"
+    },
+    {
+      "Team": "Punjab Kings",
+      "ChasedWins": 54,
+      "MatchesChased": 105,
+      "ChasingWinPct": 51.43,
+      "CI_Low": 41.99,
+      "CI_High": 60.77,
+      "Status": "Active"
+    },
+    {
+      "Team": "Sunrisers Hyderabad",
+      "ChasedWins": 40,
+      "MatchesChased": 78,
+      "ChasingWinPct": 51.28,
+      "CI_Low": 40.39,
+      "CI_High": 62.05,
+      "Status": "Active"
+    },
+    {
+      "Team": "Delhi Capitals",
+      "ChasedWins": 64,
+      "MatchesChased": 131,
+      "ChasingWinPct": 48.85,
+      "CI_Low": 40.45,
+      "CI_High": 57.32,
+      "Status": "Active"
+    },
+    {
+      "Team": "Deccan Chargers",
+      "ChasedWins": 11,
+      "MatchesChased": 32,
+      "ChasingWinPct": 34.38,
+      "CI_Low": 20.41,
+      "CI_High": 51.69,
+      "Status": "Defunct"
+    },
+    {
+      "Team": "Lucknow Super Giants",
+      "ChasedWins": 5,
+      "MatchesChased": 15,
+      "ChasingWinPct": 33.33,
+      "CI_Low": 15.18,
+      "CI_High": 58.29,
+      "Status": "Active"
+    },
+    {
+      "Team": "Pune Warriors",
+      "ChasedWins": 6,
+      "MatchesChased": 25,
+      "ChasingWinPct": 24.0,
+      "CI_Low": 11.5,
+      "CI_High": 43.43,
+      "Status": "Defunct"
+    }
+  ],
+  "fastest_fifty": [
+    {
+      "SeasonKey": 2008,
+      "MatchID": 335990,
+      "Batter": "YK Pathan",
+      "BattingCode": "RR",
+      "BatterCumBallsFaced": 21,
+      "RawBatterBallsFaced": 21,
+      "BatterCumRuns": 51
+    },
+    {
+      "SeasonKey": 2009,
+      "MatchID": 392237,
+      "Batter": "AC Gilchrist",
+      "BattingCode": "DCH",
+      "BatterCumBallsFaced": 17,
+      "RawBatterBallsFaced": 16,
+      "BatterCumRuns": 50
+    },
+    {
+      "SeasonKey": 2010,
+      "MatchID": 419112,
+      "Batter": "RV Uthappa",
+      "BattingCode": "RCB",
+      "BatterCumBallsFaced": 19,
+      "RawBatterBallsFaced": 19,
+      "BatterCumRuns": 51
+    },
+    {
+      "SeasonKey": 2011,
+      "MatchID": 501206,
+      "Batter": "PC Valthaty",
+      "BattingCode": "PBKS",
+      "BatterCumBallsFaced": 23,
+      "RawBatterBallsFaced": 24,
+      "BatterCumRuns": 50
+    },
+    {
+      "SeasonKey": 2012,
+      "MatchID": 548324,
+      "Batter": "OA Shah",
+      "BattingCode": "RR",
+      "BatterCumBallsFaced": 19,
+      "RawBatterBallsFaced": 19,
+      "BatterCumRuns": 50
+    },
+    {
+      "SeasonKey": 2013,
+      "MatchID": 598027,
+      "Batter": "CH Gayle",
+      "BattingCode": "RCB",
+      "BatterCumBallsFaced": 17,
+      "RawBatterBallsFaced": 16,
+      "BatterCumRuns": 50
+    },
+    {
+      "SeasonKey": 2014,
+      "MatchID": 734037,
+      "Batter": "YK Pathan",
+      "BattingCode": "KKR",
+      "BatterCumBallsFaced": 15,
+      "RawBatterBallsFaced": 15,
+      "BatterCumRuns": 50
+    },
+    {
+      "SeasonKey": 2015,
+      "MatchID": 829717,
+      "Batter": "Harbhajan Singh",
+      "BattingCode": "MI",
+      "BatterCumBallsFaced": 19,
+      "RawBatterBallsFaced": 19,
+      "BatterCumRuns": 53
+    },
+    {
+      "SeasonKey": 2016,
+      "MatchID": 980945,
+      "Batter": "CH Morris",
+      "BattingCode": "DC",
+      "BatterCumBallsFaced": 17,
+      "RawBatterBallsFaced": 17,
+      "BatterCumRuns": 52
+    },
+    {
+      "SeasonKey": 2017,
+      "MatchID": 1082636,
+      "Batter": "SP Narine",
+      "BattingCode": "KKR",
+      "BatterCumBallsFaced": 15,
+      "RawBatterBallsFaced": 15,
+      "BatterCumRuns": 50
+    },
+    {
+      "SeasonKey": 2018,
+      "MatchID": 1136562,
+      "Batter": "KL Rahul",
+      "BattingCode": "PBKS",
+      "BatterCumBallsFaced": 14,
+      "RawBatterBallsFaced": 14,
+      "BatterCumRuns": 51
+    },
+    {
+      "SeasonKey": 2019,
+      "MatchID": 1178422,
+      "Batter": "HH Pandya",
+      "BattingCode": "MI",
+      "BatterCumBallsFaced": 17,
+      "RawBatterBallsFaced": 17,
+      "BatterCumRuns": 52
+    },
+    {
+      "SeasonKey": 2020,
+      "MatchID": 1216542,
+      "Batter": "N Pooran",
+      "BattingCode": "PBKS",
+      "BatterCumBallsFaced": 17,
+      "RawBatterBallsFaced": 17,
+      "BatterCumRuns": 50
+    },
+    {
+      "SeasonKey": 2021,
+      "MatchID": 1254088,
+      "Batter": "Ishan Kishan",
+      "BattingCode": "MI",
+      "BatterCumBallsFaced": 16,
+      "RawBatterBallsFaced": 16,
+      "BatterCumRuns": 50
+    },
+    {
+      "SeasonKey": 2022,
+      "MatchID": 1304060,
+      "Batter": "PJ Cummins",
+      "BattingCode": "KKR",
+      "BatterCumBallsFaced": 14,
+      "RawBatterBallsFaced": 13,
+      "BatterCumRuns": 50
+    },
+    {
+      "SeasonKey": 2023,
+      "MatchID": 1359530,
+      "Batter": "YBK Jaiswal",
+      "BattingCode": "RR",
+      "BatterCumBallsFaced": 13,
+      "RawBatterBallsFaced": 13,
+      "BatterCumRuns": 50
+    }
+  ],
+  "top_10_venues": [
+    {
+      "VenueName": "Wankhede Stadium",
+      "City": "Mumbai",
+      "Country": "India",
+      "MatchesHostedTotal": 111,
+      "MatchesWithBBB": 110
+    },
+    {
+      "VenueName": "M Chinnaswamy Stadium",
+      "City": "Bengaluru",
+      "Country": "India",
+      "MatchesHostedTotal": 87,
+      "MatchesWithBBB": 83
+    },
+    {
+      "VenueName": "Eden Gardens",
+      "City": "Kolkata",
+      "Country": "India",
+      "MatchesHostedTotal": 86,
+      "MatchesWithBBB": 86
+    },
+    {
+      "VenueName": "Arun Jaitley Stadium",
+      "City": "Delhi",
+      "Country": "India",
+      "MatchesHostedTotal": 85,
+      "MatchesWithBBB": 83
+    },
+    {
+      "VenueName": "MA Chidambaram Stadium",
+      "City": "Chennai",
+      "Country": "India",
+      "MatchesHostedTotal": 76,
+      "MatchesWithBBB": 74
+    },
+    {
+      "VenueName": "Rajiv Gandhi International Stadium",
+      "City": "Hyderabad",
+      "Country": "India",
+      "MatchesHostedTotal": 71,
+      "MatchesWithBBB": 70
+    },
+    {
+      "VenueName": "Punjab Cricket Association IS Bindra Stadium",
+      "City": "Mohali",
+      "Country": "India",
+      "MatchesHostedTotal": 61,
+      "MatchesWithBBB": 61
+    },
+    {
+      "VenueName": "Sawai Mansingh Stadium",
+      "City": "Jaipur",
+      "Country": "India",
+      "MatchesHostedTotal": 52,
+      "MatchesWithBBB": 52
+    },
+    {
+      "VenueName": "Maharashtra Cricket Association Stadium",
+      "City": "Pune",
+      "Country": "India",
+      "MatchesHostedTotal": 51,
+      "MatchesWithBBB": 51
+    },
+    {
+      "VenueName": "Dubai International Cricket Stadium",
+      "City": "Dubai",
+      "Country": "UAE",
+      "MatchesHostedTotal": 46,
+      "MatchesWithBBB": 43
+    }
+  ],
+  "toss_by_season_2008_2022": [
+    {
+      "Season": 2008,
+      "Total": 58,
+      "FieldFirst": 32,
+      "TossWins": 28,
+      "FieldPct": 55.2,
+      "TossWinPct": 48.3
+    },
+    {
+      "Season": 2009,
+      "Total": 57,
+      "FieldFirst": 22,
+      "TossWins": 33,
+      "FieldPct": 38.6,
+      "TossWinPct": 57.9
+    },
+    {
+      "Season": 2010,
+      "Total": 60,
+      "FieldFirst": 21,
+      "TossWins": 31,
+      "FieldPct": 35.0,
+      "TossWinPct": 51.7
+    },
+    {
+      "Season": 2011,
+      "Total": 72,
+      "FieldFirst": 48,
+      "TossWins": 38,
+      "FieldPct": 66.7,
+      "TossWinPct": 52.8
+    },
+    {
+      "Season": 2012,
+      "Total": 74,
+      "FieldFirst": 37,
+      "TossWins": 33,
+      "FieldPct": 50.0,
+      "TossWinPct": 44.6
+    },
+    {
+      "Season": 2013,
+      "Total": 76,
+      "FieldFirst": 31,
+      "TossWins": 36,
+      "FieldPct": 40.8,
+      "TossWinPct": 47.4
+    },
+    {
+      "Season": 2014,
+      "Total": 60,
+      "FieldFirst": 41,
+      "TossWins": 30,
+      "FieldPct": 68.3,
+      "TossWinPct": 50.0
+    },
+    {
+      "Season": 2015,
+      "Total": 57,
+      "FieldFirst": 32,
+      "TossWins": 28,
+      "FieldPct": 56.1,
+      "TossWinPct": 49.1
+    },
+    {
+      "Season": 2016,
+      "Total": 60,
+      "FieldFirst": 49,
+      "TossWins": 34,
+      "FieldPct": 81.7,
+      "TossWinPct": 56.7
+    },
+    {
+      "Season": 2017,
+      "Total": 59,
+      "FieldFirst": 48,
+      "TossWins": 34,
+      "FieldPct": 81.4,
+      "TossWinPct": 57.6
+    },
+    {
+      "Season": 2018,
+      "Total": 60,
+      "FieldFirst": 50,
+      "TossWins": 32,
+      "FieldPct": 83.3,
+      "TossWinPct": 53.3
+    },
+    {
+      "Season": 2019,
+      "Total": 59,
+      "FieldFirst": 49,
+      "TossWins": 36,
+      "FieldPct": 83.1,
+      "TossWinPct": 61.0
+    },
+    {
+      "Season": 2020,
+      "Total": 60,
+      "FieldFirst": 33,
+      "TossWins": 25,
+      "FieldPct": 55.0,
+      "TossWinPct": 41.7
+    },
+    {
+      "Season": 2021,
+      "Total": 60,
+      "FieldFirst": 44,
+      "TossWins": 35,
+      "FieldPct": 73.3,
+      "TossWinPct": 58.3
+    },
+    {
+      "Season": 2022,
+      "Total": 74,
+      "FieldFirst": 59,
+      "TossWins": 36,
+      "FieldPct": 79.7,
+      "TossWinPct": 48.6
+    }
+  ],
+  "alltime_top10_batters": [
+    {
+      "BatterKey": 653,
+      "Batter": "V Kohli",
+      "Runs": 7122,
+      "Balls": 5468,
+      "Fours": 631,
+      "Sixes": 230,
+      "Matches": 223,
+      "StrikeRate": 130.25
+    },
+    {
+      "BatterKey": 534,
+      "Batter": "S Dhawan",
+      "Runs": 6573,
+      "Balls": 5167,
+      "Fours": 745,
+      "Sixes": 148,
+      "Matches": 213,
+      "StrikeRate": 127.21
+    },
+    {
+      "BatterKey": 151,
+      "Batter": "DA Warner",
+      "Runs": 6310,
+      "Balls": 4508,
+      "Fours": 637,
+      "Sixes": 224,
+      "Matches": 172,
+      "StrikeRate": 139.97
+    },
+    {
+      "BatterKey": 497,
+      "Batter": "RG Sharma",
+      "Runs": 6165,
+      "Balls": 4729,
+      "Fours": 547,
+      "Sixes": 257,
+      "Matches": 233,
+      "StrikeRate": 130.37
+    },
+    {
+      "BatterKey": 568,
+      "Batter": "SK Raina",
+      "Runs": 5512,
+      "Balls": 4029,
+      "Fours": 506,
+      "Sixes": 202,
+      "Matches": 198,
+      "StrikeRate": 136.81
+    },
+    {
+      "BatterKey": 386,
+      "Batter": "MS Dhoni",
+      "Runs": 5082,
+      "Balls": 3739,
+      "Fours": 349,
+      "Sixes": 239,
+      "Matches": 217,
+      "StrikeRate": 135.92
+    },
+    {
+      "BatterKey": 30,
+      "Batter": "AB de Villiers",
+      "Runs": 5001,
+      "Balls": 3298,
+      "Fours": 395,
+      "Sixes": 245,
+      "Matches": 166,
+      "StrikeRate": 151.64
+    },
+    {
+      "BatterKey": 522,
+      "Batter": "RV Uthappa",
+      "Runs": 4941,
+      "Balls": 3792,
+      "Fours": 479,
+      "Sixes": 182,
+      "Matches": 195,
+      "StrikeRate": 130.3
+    },
+    {
+      "BatterKey": 126,
+      "Batter": "CH Gayle",
+      "Runs": 4875,
+      "Balls": 3259,
+      "Fours": 401,
+      "Sixes": 348,
+      "Matches": 135,
+      "StrikeRate": 149.59
+    },
+    {
+      "BatterKey": 292,
+      "Batter": "KD Karthik",
+      "Runs": 4408,
+      "Balls": 3327,
+      "Fours": 429,
+      "Sixes": 134,
+      "Matches": 216,
+      "StrikeRate": 132.49
+    }
+  ],
+  "alltime_top10_bowlers": [
+    {
+      "BowlerKey": 684,
+      "Bowler": "YS Chahal",
+      "Wickets": 183,
+      "LegalBalls": 3129,
+      "RunsConceded": 3982,
+      "DotBalls": 1086,
+      "Matches": 141,
+      "Economy": 7.64
+    },
+    {
+      "BowlerKey": 158,
+      "Bowler": "DJ Bravo",
+      "Wickets": 183,
+      "LegalBalls": 3120,
+      "RunsConceded": 4360,
+      "DotBalls": 998,
+      "Matches": 158,
+      "Economy": 8.38
+    },
+    {
+      "BowlerKey": 458,
+      "Bowler": "PP Chawla",
+      "Wickets": 177,
+      "LegalBalls": 3574,
+      "RunsConceded": 4706,
+      "DotBalls": 1243,
+      "Matches": 177,
+      "Economy": 7.9
+    },
+    {
+      "BowlerKey": 10,
+      "Bowler": "A Mishra",
+      "Wickets": 170,
+      "LegalBalls": 3287,
+      "RunsConceded": 4043,
+      "DotBalls": 1149,
+      "Matches": 158,
+      "Economy": 7.38
+    },
+    {
+      "BowlerKey": 469,
+      "Bowler": "R Ashwin",
+      "Wickets": 169,
+      "LegalBalls": 4140,
+      "RunsConceded": 4841,
+      "DotBalls": 1441,
+      "Matches": 191,
+      "Economy": 7.02
+    },
+    {
+      "BowlerKey": 94,
+      "Bowler": "B Kumar",
+      "Wickets": 169,
+      "LegalBalls": 3544,
+      "RunsConceded": 4367,
+      "DotBalls": 1496,
+      "Matches": 159,
+      "Economy": 7.39
+    },
+    {
+      "BowlerKey": 571,
+      "Bowler": "SL Malinga",
+      "Wickets": 168,
+      "LegalBalls": 2779,
+      "RunsConceded": 3295,
+      "DotBalls": 1127,
+      "Matches": 120,
+      "Economy": 7.11
+    },
+    {
+      "BowlerKey": 584,
+      "Bowler": "SP Narine",
+      "Wickets": 163,
+      "LegalBalls": 3721,
+      "RunsConceded": 4175,
+      "DotBalls": 1438,
+      "Matches": 160,
+      "Economy": 6.73
+    },
+    {
+      "BowlerKey": 489,
+      "Bowler": "RA Jadeja",
+      "Wickets": 151,
+      "LegalBalls": 3517,
+      "RunsConceded": 4466,
+      "DotBalls": 1132,
+      "Matches": 194,
+      "Economy": 7.62
+    },
+    {
+      "BowlerKey": 223,
+      "Bowler": "Harbhajan Singh",
+      "Wickets": 149,
+      "LegalBalls": 3392,
+      "RunsConceded": 4007,
+      "DotBalls": 1252,
+      "Matches": 159,
+      "Economy": 7.09
+    }
+  ],
+  "top10_player_of_match_2008_2022": [
+    {
+      "Player": "AB de Villiers",
+      "Awards": 25
+    },
+    {
+      "Player": "CH Gayle",
+      "Awards": 22
+    },
+    {
+      "Player": "RG Sharma",
+      "Awards": 18
+    },
+    {
+      "Player": "DA Warner",
+      "Awards": 18
+    },
+    {
+      "Player": "MS Dhoni",
+      "Awards": 17
+    },
+    {
+      "Player": "SR Watson",
+      "Awards": 16
+    },
+    {
+      "Player": "YK Pathan",
+      "Awards": 16
+    },
+    {
+      "Player": "SK Raina",
+      "Awards": 14
+    },
+    {
+      "Player": "KA Pollard",
+      "Awards": 14
+    },
+    {
+      "Player": "V Kohli",
+      "Awards": 14
+    }
+  ],
+  "phase_summary": [
+    {
+      "Phase": "Powerplay (1-6)",
+      "Deliveries": 75167,
+      "LegalBalls": 72328,
+      "Runs": 93338,
+      "Wickets": 2855,
+      "Fours": 11380,
+      "Sixes": 2569,
+      "DotBalls": 34214,
+      "RunRate": 7.74,
+      "DotPct": 47.3,
+      "BoundaryPct": 19.3
+    },
+    {
+      "Phase": "Middle (7-15)",
+      "Deliveries": 109951,
+      "LegalBalls": 106815,
+      "Runs": 137480,
+      "Wickets": 4564,
+      "Fours": 9659,
+      "Sixes": 4776,
+      "DotBalls": 34580,
+      "RunRate": 7.72,
+      "DotPct": 32.4,
+      "BoundaryPct": 13.5
+    },
+    {
+      "Phase": "Death (16-20)",
+      "Deliveries": 54575,
+      "LegalBalls": 52018,
+      "Runs": 85474,
+      "Wickets": 4408,
+      "Fours": 6169,
+      "Sixes": 4249,
+      "DotBalls": 14863,
+      "RunRate": 9.86,
+      "DotPct": 28.6,
+      "BoundaryPct": 20.0
+    }
+  ],
+  "charts_generated": [
+    "01_orange_cap_by_season.png",
+    "02_most_sixes_by_season.png",
+    "03_purple_cap_by_season.png",
+    "04_most_dot_balls_by_season.png",
+    "05_targets_highest_lowest_dls.png",
+    "06_ipl_titles_and_finals.png",
+    "07_chasing_vs_defending_by_season.png",
+    "08_chasing_win_pct_by_team.png",
+    "09_fastest_fifty_by_season.png",
+    "10_venues_and_toss_impact.png"
+  ]
+}
